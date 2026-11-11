@@ -49,6 +49,7 @@ vim.keymap.set(
     telescope_builtin.lsp_references,
     { desc = "Telescope lsp references" }
 )
+vim.keymap.set("n", "<leader>fgs", telescope_builtin.git_status, { desc = "Telescope git status" })
 
 -- windows
 vim.keymap.set("n", "-", "<C-w>s", { desc = "Horizontal split" })
@@ -124,17 +125,11 @@ vim.keymap.set("n", "<leader>crp", ':let @+ = expand("%:.")<CR>', {
     desc = "Copy current buffer relative file path",
 })
 
--- search and navigation (centered)
-vim.keymap.set("n", "n", "nzzzv", { desc = "Next search result (centered)" })
-vim.keymap.set("n", "N", "Nzzzv", { desc = "Previous search result (centered)" })
-vim.keymap.set("n", "<C-d>", "<C-d>zz", { desc = "Half page down (centered)" })
-vim.keymap.set("n", "<C-u>", "<C-u>zz", { desc = "Half page up (centered)" })
-
 -- VS code style move line up/down using alt
--- vim.keymap.set("n", "<A-j>", ":m .+1<CR>==", { desc = "Move line down" })
--- vim.keymap.set("n", "<A-k>", ":m .-2<CR>==", { desc = "Move line up" })
--- vim.keymap.set("v", "<A-j>", ":m '>+1<CR>gv=gv", { desc = "Move selection down" })
--- vim.keymap.set("v", "<A-k>", ":m '<-2<CR>gv=gv", { desc = "Move selection up" })
+vim.keymap.set("n", "<A-j>", ":m .+1<CR>==", { desc = "Move line down" })
+vim.keymap.set("n", "<A-k>", ":m .-2<CR>==", { desc = "Move line up" })
+vim.keymap.set("v", "<A-j>", ":m '>+1<CR>gv=gv", { desc = "Move selection down" })
+vim.keymap.set("v", "<A-k>", ":m '<-2<CR>gv=gv", { desc = "Move selection up" })
 
 -- command
 vim.keymap.set("n", "<leader><leader>", ":", { desc = "Start writing command" })
